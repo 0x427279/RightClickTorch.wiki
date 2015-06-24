@@ -1,0 +1,1 @@
+[Official Wiki](http://wiki.walterweight.org/doku.php?id=rightclicktorch)
